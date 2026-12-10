@@ -1,8 +1,11 @@
+
 export default function ProjectCard({
   title,
   description,
   technologies,
   image,
+  link,
+  github,
 }) {
   return (
     <div className="group bg-[#112e42] rounded-2xl overflow-hidden border border-cyan-500 shadow-lg hover:-translate-y-2 hover:shadow-[0_0_35px_#00e5ff] transition-all duration-300">
@@ -42,22 +45,44 @@ export default function ProjectCard({
         {/* Buttons */}
         <div className="flex gap-4 mt-8">
 
-          <button
-            className="flex-1 py-3 rounded-lg bg-cyan-400 text-[#081b29] font-bold hover:scale-105 transition duration-300"
-          >
-            View Project
-          </button>
+          {link ? (
+            <a
+              href={link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex-1 text-center py-3 rounded-lg bg-cyan-400 text-[#081b29] font-bold hover:scale-105 transition duration-300"
+            >
+              View Project
+            </a>
+          ) : (
+            <button
+              disabled
+              className="flex-1 py-3 rounded-lg bg-gray-500 text-gray-300 font-bold cursor-not-allowed"
+            >
+              Coming Soon
+            </button>
+          )}
 
-          <button
-            className="flex-1 py-3 rounded-lg border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#081b29] transition duration-300"
-          >
-            GitHub
-          </button>
+          {github ? (
+            <a
+              href={github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex-1 text-center py-3 rounded-lg border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#081b29] transition duration-300"
+            >
+              GitHub
+            </a>
+          ) : (
+            <button
+              disabled
+              className="flex-1 py-3 rounded-lg border border-gray-500 text-gray-500 cursor-not-allowed"
+            >
+              GitHub
+            </button>
+          )}
 
         </div>
-
       </div>
-
     </div>
   );
 }
