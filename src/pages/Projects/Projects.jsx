@@ -47,7 +47,7 @@ export default function Projects() {
               "Local Storage",
               "XML",
             ]}
-            image="/images/projects/project1.jpg"
+            image="/images/projects/visitor-log.webp"
             link="https://vistors-log.vercel.app/katawan.html"
             github="https://github.com/andreimc21/Vistors-log"
           />
