@@ -3,25 +3,25 @@ import ProjectCard from "../../components/ProjectCard/ProjectCard";
 
 export default function Projects() {
   return (
-    <section className="min-h-screen bg-[#081b29] text-white py-20">
+    <section className="min-h-screen bg-[#081b29] text-white py-16 sm:py-20 pt-28 sm:pt-32">
 
-      <div className="max-w-7xl mx-auto px-8">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8">
 
         {/* Section Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-12 sm:mb-16">
 
-          <h2 className="text-5xl font-bold">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold">
             My <span className="text-cyan-400">Projects</span>
           </h2>
 
-          <p className="text-gray-400 mt-4">
+          <p className="text-sm sm:text-base text-gray-400 mt-3 sm:mt-4 max-w-xl mx-auto">
             Some of the projects I have built during my studies.
           </p>
 
         </div>
 
         {/* Project Cards */}
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch">
 
           {/* Library Management System */}
           <ProjectCard
